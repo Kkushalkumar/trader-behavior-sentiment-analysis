@@ -1,0 +1,18 @@
+# ===============================
+# Trader Performance vs Sentiment
+# Primetrade.ai Assignment
+# ===============================
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+sns.set_style("whitegrid")
+
+# Load datasets
+sentiment = pd.read_csv("../data/bitcoin_sentiment.csv")
+trades = pd.read_csv("../data/historical_trader_data.csv")
+
+print("Sentiment shape:", sentiment.shape)
+print("Trades shape:", trades.shape)
